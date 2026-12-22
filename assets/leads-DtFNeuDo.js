@@ -1,0 +1,1 @@
+async function e(e){return await new Promise(e=>setTimeout(e,900)),{mode:`demo`}}export{e as t};

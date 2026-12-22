@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hitcherxb.github.io/company-website-live/sitemap.xml
