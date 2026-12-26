@@ -1,1 +1,1 @@
-Published copy of a demonstration website. Generated automatically, so edits here are overwritten.
+Published copy of the website. Generated automatically, so edits here are overwritten.
